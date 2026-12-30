@@ -1,0 +1,10 @@
+# ينشر مجلد website فقط، ومجلد guides يبقى داخليًا
+[build]
+  publish = "website"
+  command = ""
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
